@@ -1,139 +1,325 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>My Resume and Bio-data</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- External CSS -->
+    <title>Resume and Bio-data | Deepthi R</title>
+
     <link rel="stylesheet" href="style.css">
-
-    <!-- jQuery Library -->
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-
 </head>
 
 <body>
 
-    <h1>MY RESUME AND BIO-DATA</h1>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-inner">
 
-    <!-- Navigation -->
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#biodata">Bio-data</a>
-        <a href="#contact">Contact</a>
-    </nav>
+            <a class="brand" href="#home">
+                Deepthi<span> R</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#resume">Resume</a>
+                <a href="#biodata">Bio-data</a>
+            </nav>
+
+        </div>
+    </header>
 
     <!-- Home Section -->
-    <section id="home">
-        <h2>Welcome to My Resume</h2>
+    <section class="hero" id="home">
+        <div class="container">
 
-        <h3>Deepthi R</h3>
+            <div class="eyebrow">Welcome to my profile</div>
 
-        <p>Computer Science Engineering Student</p>
+            <h1>Deepthi R</h1>
 
-        <p>Aspiring Full Stack Web Developer</p>
+            <h3>B.E. Computer Science and Engineering</h3>
 
-        <button onclick="welcome()">Welcome</button>
+            <p>
+                PES Institute of Technology and Management,
+                Shivamogga.
+            </p>
 
+            <div class="buttons">
+                <a href="#resume" class="btn">View Resume</a>
+
+                <a href="#biodata" class="btn secondary">
+                    View Bio-data
+                </a>
+            </div>
+
+        </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education">
-        <h2>Educational Qualification</h2>
+    <!-- Resume Section -->
+    <section class="section" id="resume">
 
-        <table>
-            <tr>
-                <th>Course</th>
-                <th>Institution</th>
-                <th>Percentage</th>
-            </tr>
+        <div class="container">
 
-            <tr>
-                <td>SSLC</td>
-                <td>KGR Rural High School</td>
-                <td>91.20%</td>
-            </tr>
+            <h1 class="section-title">MY RESUME</h1>
 
-            <tr>
-                <td>PUC</td>
-                <td>BGS Gurukula College</td>
-                <td>92%</td>
-            </tr>
+            <article class="sheet">
 
-            <tr>
-                <td>BE</td>
-                <td>PESITM Shivamogga</td>
-                <td>Studying</td>
-            </tr>
-        </table>
-    </section>
+                <header class="resume-header">
+                    <h1>Deepthi R</h1>
 
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>My Skills</h2>
+                    <p>B.E. Computer Science and Engineering</p>
+                    <p>PESITM, Shivamogga</p>
+                    <p>Email:deepthigowda312@gmail.com</p>
+                    <p>Phone:9392657383</p>
+                </header>
 
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Java</li>
-        </ul>
+                <div class="content">
+
+                    <h2>Career Objective</h2>
+
+                    <p>
+                        To obtain an opportunity in the field of
+                        web development where I can apply my
+                        technical knowledge, improve my skills
+                        and contribute to developing innovative
+                        applications.
+                    </p>
+
+                    <h2>Educational Qualifications</h2>
+
+                    <table>
+                        <tr>
+                            <th>Qualification</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                            <th>Percentage</th>
+                        </tr>
+
+                        <tr>
+                            <td>SSLC</td>
+                            <td>KGR Rural High School</td>
+                            <td>2022</td>
+                            <td>91.20%</td>
+                        </tr>
+
+                        <tr>
+                            <td>PUC</td>
+                            <td>BGS Gurukula Independent College</td>
+                            <td>2024</td>
+                            <td>92%</td>
+                        </tr>
+
+                        <tr>
+                            <td>BE CSE</td>
+                            <td>PESITM, Shivamogga</td>
+                            <td>2024-2028</td>
+                            <td>Pursuing</td>
+                        </tr>
+                    </table>
+
+                    <h2>Technical Skills</h2>
+
+                    <ul>
+                        <li>C Programming</li>
+                        <li>Java</li>
+                        <li>Python</li>
+                        <li>HTML and CSS</li>
+                        <li>JavaScript</li>
+                        <li>MySQL</li>
+                        <li>Git and GitHub</li>
+                    </ul>
+
+                    <h2>Internship</h2>
+
+                    <p>
+                        Completed a 24-day internship at
+                        Codomax Digital Solutions.
+                    </p>
+
+                    <h2>Academic Project</h2>
+
+                    <h3>
+                        Credit Card Fraud Detection Using
+                        Machine Learning
+                    </h3>
+
+                    <p>
+                        Developed a system to identify fraudulent
+                        and legitimate transactions using the
+                        Random Forest Classifier.
+                    </p>
+
+                    <h2>Certifications</h2>
+
+                    <ul>
+                        <li>Basics of Python - Infosys</li>
+                        <li>Programming Using Java - Infosys</li>
+                    </ul>
+
+
+                    <div class="signature">
+                        <strong>Deepthi R</strong>
+                        <small>Signature</small>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <div class="print-button">
+                <button class="btn" data-print="resume">
+                    Print Resume
+                </button>
+            </div>
+
+        </div>
+
     </section>
 
     <!-- Bio-data Section -->
-    <section id="biodata">
-        <h2>Personal Details</h2>
+    <section class="section biodata-section" id="biodata">
 
-        <p><b>Name:</b> Deepthi R</p>
+        <div class="container">
 
-        <p><b>Course:</b> Computer Science & Engineering</p>
+            <h1 class="section-title">MY BIO-DATA</h1>
 
-        <p><b>College:</b> PESITM Shivamogga</p>
+            <article class="sheet">
 
-        <p><b>Hometown:</b> Bhadravathi</p>
+                <header class="resume-header">
+                    <h1>BIO-DATA</h1>
+                    <h3>Deepthi R</h3>
+                </header>
 
-        <p><b>Hobbies:</b> Drawing and Watching Movies</p>
+                <div class="content">
 
-        <p><b>Career Goal:</b> Full Stack Web Developer</p>
+                    <h2>Personal Details</h2>
+
+                    <table>
+                        <tr>
+                            <th>Full Name</th>
+                            <td>Deepthi R</td>
+                        </tr>
+
+                        <tr>
+                            <th>Gender</th>
+                            <td>Female</td>
+                        </tr>
+
+                        <tr>
+                            <th>Date of Birth</th>
+                            <td>13-08-2006</td>
+                        </tr>
+
+                        <tr>
+                            <th>Nationality</th>
+                            <td>Indian</td>
+                        </tr>
+
+                        <tr>
+                            <th>Address</th>
+                            <td>Bhadravathi, Karnataka</td>
+                        </tr>
+
+                        <tr>
+                            <th>Email</th>
+                            <td>deepthigowda3122gamil.com</td>
+                        </tr>
+
+                        <tr>
+                            <th>Phone</th>
+                            <td>9493957683</td>
+                        </tr>
+
+                        <tr>
+                            <th>Languages Known</th>
+                            <td>Kannada, English</td>
+                        </tr>
+                    </table>
+
+                    <h2>Educational Details</h2>
+
+                    <table>
+                        <tr>
+                            <th>Qualification</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                        </tr>
+
+                        <tr>
+                            <td>SSLC</td>
+                            <td>KGR Rural High School</td>
+                            <td>2022</td>
+                        </tr>
+
+                        <tr>
+                            <td>PUC</td>
+                            <td>BGS Gurukula Independent College</td>
+                            <td>2024</td>
+                        </tr>
+
+                        <tr>
+                            <td>BE CSE</td>
+                            <td>PESITM, Shivamogga</td>
+                            <td>2024-2028</td>
+                        </tr>
+                    </table>
+
+                    <h2>Hobbies</h2>
+
+                    <ul>
+                        <li>Drawing</li>
+                        <li>Learning New Technologies</li>
+                        <li>Web Development</li>
+                    </ul>
+
+                    <div class="signature">
+                        <strong>Deepthi R</strong>
+                        <small>Signature</small>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <div class="print-button">
+                <button class="btn" data-print="biodata">
+                    Print Bio-data
+                </button>
+            </div>
+
+        </div>
+
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
-
-        <p>Email: deepthigowda312@gmail.com@gmail.com</p>
-
-        <p>Phone: 9876543210</p>
-    </section>
-
-    <footer>
-        2026 My Resume Website</p>
+    <!-- Footer -->
+    <footer class="footer">
+        © <span class="year"></span> Deepthi R |
+        Personal Profile
     </footer>
 
 
-    <!-- JavaScript Code -->
+    <!-- JavaScript -->
     <script>
 
-        function welcome() {
-            alert("Welcome to My Resume Website!");
-        }
-
-        function changeColor() {
-            document.body.style.backgroundColor = "lightyellow";
-        }
-
-    </script>
+        // Display current year
+        document.querySelector(".year").textContent =
+            new Date().getFullYear();
 
 
-    <!-- jQuery Code -->
-    <script>
+        // Print Resume or Bio-data separately
+        document.querySelectorAll("[data-print]").forEach(function(button) {
 
-        $(document).ready(function() {
+            button.addEventListener("click", function() {
 
-            $("h3").click(function() {
-                $(this).hide();
+                let section = button.getAttribute("data-print");
+
+                document.body.setAttribute("data-print-section", section);
+
+                window.print();
+
+                document.body.removeAttribute("data-print-section");
+
             });
 
         });
